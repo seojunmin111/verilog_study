@@ -26,25 +26,25 @@ Verilog로 디지털 논리 회로부터 통신 회로까지 직접 설계하고
 
 | 회로 | 설명 |
 |------|------|
-| [기본 ALU](src/ALU/fundamental_ALU/README.md) | 덧셈, 뺄셈, AND, OR |
-| [가감산기](src/ALU/add_sub4/README.md) | 2의 보수를 이용한 4비트 가감산기 |
-| [ALU + 가감산기](src/ALU/alu_struct/README.md) | 직접 만든 가감산기를 넣은 ALU |
-| [상태 플래그](src/ALU/flags/README.md) | Zero, Negative, Carry, Overflow |
+| [기본 ALU](src/RTL/ALU/fundamental_ALU/README.md) | 덧셈, 뺄셈, AND, OR |
+| [가감산기](src/RTL/ALU/add_sub4/README.md) | 2의 보수를 이용한 4비트 가감산기 |
+| [ALU + 가감산기](src/RTL/ALU/alu_struct/README.md) | 직접 만든 가감산기를 넣은 ALU |
+| [상태 플래그](src/RTL/ALU/flags/README.md) | Zero, Negative, Carry, Overflow |
 
 ## 3. 상태 머신과 시계
 
 | 회로 | 설명 |
 |------|------|
-| [신호등](src/traffic_light/README.md) | 상태도를 코드로 옮긴 FSM |
-| [디지털 시계](src/digital_clock_display/digital_clock/README.md) | 시, 분, 초 카운터 |
-| [디지털 시계 + 7세그먼트](src/digital_clock_display/digital_all/README.md) | 1초 생성기와 표시 장치 |
+| [신호등](src/RTL/traffic_light/README.md) | 상태도를 코드로 옮긴 FSM |
+| [디지털 시계](src/RTL/digital_clock_display/digital_clock/README.md) | 시, 분, 초 카운터 |
+| [디지털 시계 + 7세그먼트](src/RTL/digital_clock_display/digital_all/README.md) | 1초 생성기와 표시 장치 |
 
 ## 4. 통신
 
 | 회로 | 설명 |
 |------|------|
-| [UART](src/UART/README.md) | 보레이트 생성기, TX, RX, 0~255 루프백 |
-| [SPI](src/SPI/README.md) | Mode 0 마스터와 슬레이브 |
+| [UART](src/RTL/UART/README.md) | 보레이트 생성기, TX, RX, 0~255 루프백 |
+| [SPI](src/RTL/SPI/README.md) | Mode 0 마스터와 슬레이브 |
 
 ## 폴더 구성
 

@@ -16,7 +16,7 @@ A, B ─┬─► add_sub4 ─┴─► as_y ──► 00, 01 ┐
 
 ## 2. 설계 코드
 
-> 함께 추가해야 하는 파일: [`add_sub4.v`](../add_sub4/rtl/add_sub4.v), [`adder.v`](../../fundamental/Adder/rtl/adder.v)
+> 함께 추가해야 하는 파일: [`add_sub4.v`](../add_sub4/rtl/add_sub4.v), [`adder.v`](../../../fundamental/Adder/rtl/adder.v)
 
 [`rtl/alu_truct.v`](rtl/alu_truct.v)
 

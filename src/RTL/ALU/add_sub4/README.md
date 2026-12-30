@@ -26,7 +26,7 @@ cout ◄── fa3 ◄─c3── fa2 ◄─c2── fa1 ◄─c1── fa0 ◄�
 
 ## 2. 설계 코드
 
-> 이 모듈은 [`adder.v`](../../fundamental/Adder/rtl/adder.v)의 `full_adder`를 사용하므로 함께 추가해야 한다.
+> 이 모듈은 [`adder.v`](../../../fundamental/Adder/rtl/adder.v)의 `full_adder`를 사용하므로 함께 추가해야 한다.
 
 [`rtl/add_sub4.v`](rtl/add_sub4.v)
 

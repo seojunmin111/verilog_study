@@ -264,7 +264,7 @@ endmodule
 
 ALU에 4가지 상태 플래그를 다 넣었다.
 
-> 함께 추가해야 하는 파일: 위의 플래그 모듈 4개, [`add_sub4.v`](../add_sub4/rtl/add_sub4.v), [`adder.v`](../../fundamental/Adder/rtl/adder.v)
+> 함께 추가해야 하는 파일: 위의 플래그 모듈 4개, [`add_sub4.v`](../add_sub4/rtl/add_sub4.v), [`adder.v`](../../../fundamental/Adder/rtl/adder.v)
 
 [`alu_flags/rtl/alu_flags.v`](alu_flags/rtl/alu_flags.v)
 
