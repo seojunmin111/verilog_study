@@ -45,6 +45,13 @@ Verilog로 디지털 논리 회로부터 통신 회로까지 직접 설계하고
 |------|------|
 | [UART](src/RTL/UART/README.md) | 보레이트 생성기, TX, RX, 0~255 루프백 |
 | [SPI](src/RTL/SPI/README.md) | Mode 0 마스터와 슬레이브 |
+| [I2C](src/RTL/I2C/README.md) | 마스터와 슬레이브, 쓰기/읽기 시퀀스 검증 |
+
+## 5. FIFO
+
+| 회로 | 설명 |
+|------|------|
+| [동기식 / 비동기식 FIFO](src/RTL/FIFO/README.md) | 오버플로와 언더플로 차단, 그레이 코드, 2단 동기화 |
 
 ## 폴더 구성
 
